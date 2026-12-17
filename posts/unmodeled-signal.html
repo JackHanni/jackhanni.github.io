@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Model error is not noise · Jack Hanni</title>
+  <meta name="description" content="Why the part of the world a model leaves out should be treated as unmodeled signal, not noise.">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="../index.html">Jack Hanni</a>
+  <nav>
+    <a href="../index.html">About</a>
+    <a href="../projects.html">Projects</a>
+    <a href="../publications.html">Publications &amp; CV</a>
+    <a href="../videos.html" aria-current="page">Videos &amp; notes</a>
+  </nav>
+</div></header>
+
+<main>
+  <h1>Model error is not noise</h1>
+  <p class="meta">Draft · 2026</p>
+
+  <!-- DRAFT: a starting point in your voice to edit or replace. -->
+  <p>When a fit misses, it is tempting to call the leftover "noise". Usually it is not. A model
+  with a finite number of terms leaves out the rest of the world. What it leaves out has
+  structure, and that structure is <em>unmodeled signal</em>.</p>
+
+  <p>Unmodeled signal behaves differently from noise. Noise averages away with more data.
+  Unmodeled signal does not. Instead it <em>aliases</em>: the fit mistakes part of what it cannot
+  represent for the terms it can, and shifts their values. How much it shifts depends on where
+  you measured. The
+  <a href="https://journals.aps.org/prresearch/pdf/10.1103/qy5r-p5b7">generalized aliasing decomposition</a>
+  makes this exact. It separates <em>model insufficiency</em> (what no fit of this model could
+  capture) from aliasing (what the chosen data push into the wrong parameters).</p>
+
+  <p>That has a practical consequence. Aliasing depends on the measurement design, not on the
+  measured values, so we can choose measurements that keep it small before running a single
+  expensive experiment.</p>
+
+  <p><a href="../videos.html">← Videos &amp; notes</a></p>
+</main>
+
+<footer><div class="inner">© 2026 Jack Hanni · Built with plain HTML, hosted on GitHub Pages.</div></footer>
+</body>
+</html>

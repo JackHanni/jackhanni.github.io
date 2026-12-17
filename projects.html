@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Jack Hanni</title>
+  <meta name="description" content="Research projects and open-source code by Jack Hanni.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="index.html">Jack Hanni</a>
+  <nav>
+    <a href="index.html">About</a>
+    <a href="projects.html" aria-current="page">Projects</a>
+    <a href="publications.html">Publications &amp; CV</a>
+    <a href="videos.html">Videos &amp; notes</a>
+  </nav>
+</div></header>
+
+<main>
+  <h1>Projects</h1>
+  <p class="lede">Open-source code and the questions behind it.</p>
+
+  <div class="card" id="aliasingdesign">
+    <h3><a href="https://github.com/JackHanni/AliasingDesign.jl">AliasingDesign.jl</a></h3>
+    <p class="meta"><span class="tag">Julia</span><span class="tag">optimal design</span><span class="tag">GAD</span></p>
+    <p><strong>Which <em>n</em> experiments should you run to fit a model with <em>p</em> terms?</strong>
+    AliasingDesign picks the inputs that minimize the expected prediction risk given by the
+    generalized aliasing decomposition. That risk counts the signal the model leaves out as well
+    as label noise, and it depends only on the design, so the design is chosen before any
+    measurement. The method relaxes the design to a weight distribution, moves weight by a
+    Fisher–Rao gradient flow, rounds to <em>n</em> points, and refines the exact finite-<em>n</em>
+    cost. It works for continuous inputs and for discrete candidate pools such as crystal
+    structures.</p>
+    <figure>
+      <img src="assets/img/ce_p100.png" alt="Design cost and held-out risk versus budget n for a cluster expansion with 100 clusters">
+      <figcaption>Cluster expansion with 100 clusters. At <em>n</em> = <em>p</em> the optimized
+      design's held-out risk is about 400× lower than the median random design.</figcaption>
+    </figure>
+    <p class="links">
+      <a href="https://github.com/JackHanni/AliasingDesign.jl">Code</a>
+      <a href="assets/files/aliasingdesign_poster.pdf">Poster (PDF)</a>
+    </p>
+  </div>
+
+  <!-- Copy this card for each new public project. -->
+  <!--
+  <div class="card" id="next-project">
+    <h3>Project name</h3>
+    <p class="meta"><span class="tag">topic</span></p>
+    <p>One paragraph: the question, the idea, and what it is good for.</p>
+    <p class="links"><a href="#">Code</a> <a href="#">Paper</a> <a href="#">Video</a></p>
+  </div>
+  -->
+</main>
+
+<footer><div class="inner">© 2026 Jack Hanni · Built with plain HTML, hosted on GitHub Pages.</div></footer>
+</body>
+</html>

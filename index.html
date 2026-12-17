@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jack Hanni · Physics research</title>
+  <meta name="description" content="Jack Hanni, physics PhD student at Brigham Young University: optimal experimental design, generalized aliasing, and learning explanatory models from data.">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="inner">
+  <a class="brand" href="index.html">Jack Hanni</a>
+  <nav>
+    <a href="index.html" aria-current="page">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="publications.html">Publications &amp; CV</a>
+    <a href="videos.html">Videos &amp; notes</a>
+  </nav>
+</div></header>
+
+<main>
+  <!-- To add a photo: put it at assets/img/portrait.jpg, add class "has-photo" to the div below,
+       and uncomment the img line. -->
+  <div class="intro">
+    <!-- <img class="portrait" src="assets/img/portrait.jpg" alt="Jack Hanni"> -->
+    <div>
+      <h1>Jack Hanni</h1>
+      <p class="lede">Physics PhD student, Brigham Young University</p>
+      <p class="links">
+        <a href="https://github.com/JackHanni">GitHub</a>
+        <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">LinkedIn</a>
+        <a href="https://www.youtube.com/@YOUR-CHANNEL">YouTube</a>
+        <a href="assets/files/cv.pdf">CV</a>
+      </p>
+    </div>
+  </div>
+
+  <p>I study how to learn <em>explanatory</em> models from data: models that are small enough to
+  understand, honest about what they leave out, and useful for deciding what to measure next.
+  I work in the Department of Physics and Astronomy at BYU with Gus Hart, after earlier graduate
+  study at the University of Oregon.</p>
+
+  <h2>Research themes</h2>
+
+  <h3>What a truncated model misses</h3>
+  <p>Every practical model keeps some terms and drops the rest. The dropped terms are not noise.
+  They are signal the model cannot represent, and they leak into the fitted parameters. The
+  <a href="https://journals.aps.org/prresearch/pdf/10.1103/qy5r-p5b7">generalized aliasing decomposition</a>
+  (GAD) makes that leakage exact. It splits prediction error into model insufficiency, aliasing
+  of unmodeled signal, and label noise, and it explains effects such as double descent.</p>
+
+  <h3>Choosing which expensive data to collect</h3>
+  <p>When each data point is a costly simulation or experiment, which ones should you run?
+  Because the GAD risk depends on the design and not on the measured values, the design can be
+  optimized <em>before</em> anything is measured. I build methods and open-source software for
+  this. Applications range from cluster expansions for alloys to surrogate models of
+  simulations.</p>
+
+  <h3>From data to knobs</h3>
+  <p>Longer term, I am interested in a pipeline from data to coarse-grained descriptions
+  (renormalization-group ideas, universality classes), and from there to the few control knobs
+  that actually move a system. The aim is models that explain, not only predict.</p>
+
+  <h2>Recent</h2>
+  <ul class="plain">
+    <li><span class="meta">2026</span> · Released
+      <a href="projects.html#aliasingdesign">AliasingDesign.jl</a>, a Julia package for
+      aliasing-aware optimal experimental design.</li>
+    <li><span class="meta">2026</span> · Poster:
+      <a href="assets/files/aliasingdesign_poster.pdf">Aliasing-aware optimal design</a> (PDF).</li>
+  </ul>
+</main>
+
+<footer><div class="inner">© 2026 Jack Hanni · Built with plain HTML, hosted on GitHub Pages.</div></footer>
+</body>
+</html>
