@@ -8,7 +8,7 @@ build step. GitHub Pages serves the `main` branch at https://jackhanni.github.io
 - Pages: `index.html` (About), `projects.html`, `publications.html`, `videos.html`; notes go in `posts/`.
 - Each page has commented-out templates for new entries (project card, paper, video embed).
 - Files: put the CV at `assets/files/cv.pdf`, images in `assets/img/`.
-- Placeholders to replace: `YOUR-LINKEDIN`, `YOUR-CHANNEL`, `cv.pdf`, optional `portrait.jpg`.
+- Placeholders to replace: `YOUR-CHANNEL` (add a YouTube link to index.html and videos.html when the channel exists), `cv.pdf`, optional `portrait.jpg`.
 
 ## Preview locally
 
